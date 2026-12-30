@@ -1,0 +1,61 @@
+{"id":"d01","label":1,"lang":"en","category":"task_scam","text":"Hello! I'm Ashley with a digital marketing firm. We're hiring part-time remote staff, just 1-2 hours daily, paid every day. Can I tell you more?"}
+{"id":"d02","label":1,"lang":"en","category":"task_scam","text":"Your training account is ready. Complete 38 more tasks to finish today's set. Your balance is negative, so please recharge $260 to continue and withdraw your salary."}
+{"id":"d03","label":1,"lang":"en","category":"task_scam","text":"Job is easy: we give you hotel listings, you submit ratings to improve their ranking. You earn commission on every set of tasks. A senior mentor will guide you on Telegram."}
+{"id":"d04","label":1,"lang":"en","category":"task_scam","text":"Hi, are you open to a flexible side job? $300 to $800 a day working from your phone. Reply 1 to receive the details."}
+{"id":"d05","label":1,"lang":"en","category":"task_scam","text":"Congratulations on reaching VIP level 2! To claim the combo order bonus, you need to deposit the difference in crypto first. Your earnings will be released within an hour."}
+{"id":"d06","label":1,"lang":"en","category":"task_scam","text":"We are recruiting app reviewers for app store optimization. You'll be paid per review. Please contact our receptionist on WhatsApp to activate your account."}
+{"id":"d07","label":1,"lang":"en","category":"fake_check","text":"I'm sending a check to cover your first week plus the cost of the art supplies. After you deposit it, send the supply money to our vendor through Zelle."}
+{"id":"d08","label":1,"lang":"en","category":"fake_check","text":"The check I mailed was for more than your pay by mistake. Please return the extra $900 by money order as soon as it clears."}
+{"id":"d09","label":1,"lang":"en","category":"fake_check","text":"As my personal assistant, your first task is to receive funds into your account and transfer them to my business partner. You keep 10% of every transfer."}
+{"id":"d10","label":1,"lang":"en","category":"fake_check","text":"Caregiver job for my elderly mother. I'll mail you a payment ahead of time; take your salary and use the rest to pay the nurse who will contact you."}
+{"id":"d11","label":1,"lang":"en","category":"reshipping","text":"Merchandise coordinator, remote. Packages will arrive at your home, you check the contents, attach the new shipping labels we email you, and send them on."}
+{"id":"d12","label":1,"lang":"en","category":"reshipping","text":"We need a parcel agent in your city. Receive items from online stores and forward them abroad. Pay is $40 per package, paid monthly."}
+{"id":"d13","label":1,"lang":"en","category":"upfront_fee","text":"To begin training, you must purchase our onboarding software for $129. Don't worry, it will be refunded in your first paycheck."}
+{"id":"d14","label":1,"lang":"en","category":"upfront_fee","text":"Our agency guarantees you a federal job placement. Pay the $250 enrollment fee to get access to unlisted government openings."}
+{"id":"d15","label":1,"lang":"en","category":"upfront_fee","text":"You qualify for the work-from-home program! The registration kit is $49, pay with the link below and you can start earning tomorrow."}
+{"id":"d16","label":1,"lang":"en","category":"upfront_fee","text":"Become a mystery shopper! A small certification fee of $35 gets you listed in our shopper directory."}
+{"id":"d17","label":1,"lang":"en","category":"identity","text":"Good news, you passed the screening! Kindly send your social security number, date of birth, and a selfie holding your ID to finalize your hiring today."}
+{"id":"d18","label":1,"lang":"en","category":"identity","text":"For payroll we need your online banking username and password. This is standard for all our remote employees."}
+{"id":"d19","label":1,"lang":"en","category":"chat_interview","text":"The hiring manager will interview you over Signal text messages tomorrow at 10am. Please download the app and add the number below."}
+{"id":"d20","label":1,"lang":"en","category":"chat_interview","text":"Our HR team saw your profile on a job site and would like to offer you a remote position. Please add our hiring coordinator on Telegram to receive the offer letter."}
+{"id":"d21","label":1,"lang":"en","category":"urgency_offer","text":"Last chance! Only 2 openings remain for the remote assistant program. Respond within the next hour to keep your spot."}
+{"id":"d22","label":1,"lang":"en","category":"rental_overseas","text":"I'm the owner but I relocated to another state for my job, so I can't show the house. Send the deposit and I will mail the key and the lease."}
+{"id":"d23","label":1,"lang":"en","category":"rental_overseas","text":"I'm deployed overseas with the military and my apartment is empty. If you pay the first month through Western Union I'll arrange for the keys to be shipped to you."}
+{"id":"d24","label":1,"lang":"en","category":"rental_upfront","text":"The studio is $500/month, a great deal! Lots of people want it, so send $300 now on Venmo to reserve it before anyone else."}
+{"id":"d25","label":1,"lang":"en","category":"rental_upfront","text":"Before the viewing I need a $75 holding fee, payable by Bitcoin or gift card, then I'll give you the address."}
+{"id":"d26","label":1,"lang":"en","category":"rental_identity","text":"To pre-qualify for the room, email me your social security number and a copy of your driver's license before we meet."}
+{"id":"d27","label":1,"lang":"en","category":"rental_credit_bait","text":"Every applicant must send me a credit report screenshot from this website first. It only takes a minute: quickscore-report.info"}
+{"id":"d28","label":1,"lang":"en","category":"rental_hijacked","text":"Please don't contact the realtor listed on the other site, they are not working for me anymore. I'm renting it directly for half the price."}
+{"id":"d29","label":1,"lang":"en","category":"rental_self_tour","text":"No need to meet, you can just look through the windows. If you like it, pay the deposit by Cash App and I'll send you the door code."}
+{"id":"d30","label":1,"lang":"en","category":"task_scam","text":"Hello! We found your resume on a job board. We have a remote evaluator role with daily pay. Reply YES to receive more information."}
+{"id":"k01","label":0,"lang":"en","category":"legit_job","text":"Hi Priya, thanks for your application. Our team would like to schedule a phone interview this Thursday. Please reply with times that work for you."}
+{"id":"k02","label":0,"lang":"en","category":"legit_job","text":"Your new hire paperwork is ready in the HR portal. You'll provide your Social Security number on the W-4 and bring ID to orientation."}
+{"id":"k03","label":0,"lang":"en","category":"legit_job","text":"Hey, it's Sam from the front desk. Can you pick up a shift tomorrow morning? Let me know asap."}
+{"id":"k04","label":0,"lang":"en","category":"legit_job","text":"The summer software internship pays $48 an hour. Your official offer letter will come from our recruiting team."}
+{"id":"k05","label":0,"lang":"en","category":"legit_job","text":"Congratulations, you have been selected for the teaching assistant position after your interview. Please sign the offer in the department portal."}
+{"id":"k06","label":0,"lang":"en","category":"legit_job","text":"Please set up your direct deposit in the payroll portal before Friday. HR can help during orientation if you have questions."}
+{"id":"k07","label":0,"lang":"en","category":"legit_job","text":"Your background check link will come from our screening partner. The company covers the cost."}
+{"id":"k08","label":0,"lang":"en","category":"legit_job","text":"We will ship your work laptop and monitor to you next week. Tracking will be sent to your company email."}
+{"id":"k09","label":0,"lang":"en","category":"legit_job","text":"Text reminder: your interview at the campus bookstore is Monday at 2pm. Reply Y to confirm."}
+{"id":"k10","label":0,"lang":"en","category":"legit_job","text":"Food handler certification is required for this job. We'll reimburse the course after your first week, or you can take the free county class."}
+{"id":"k11","label":0,"lang":"en","category":"legit_job","text":"Concert staff wanted, $180 per day for two days. Apply on the venue's careers page; orientation is in person."}
+{"id":"k12","label":0,"lang":"en","category":"legit_job","text":"I'm a recruiter at a local hospital and saw your application. Are you free for a video call on Zoom this week?"}
+{"id":"k13","label":0,"lang":"en","category":"legit_rental","text":"Thanks for visiting the apartment! You can submit the application and the $35 fee on our leasing website."}
+{"id":"k14","label":0,"lang":"en","category":"legit_rental","text":"Once you sign the lease at our office, the security deposit is due before move-in."}
+{"id":"k15","label":0,"lang":"en","category":"legit_rental","text":"I venmoed you for groceries, and you owe me $30 for internet. Cash App or Zelle is fine."}
+{"id":"k16","label":0,"lang":"en","category":"legit_rental","text":"I'm out of town this weekend, but the leasing agent can show you the unit on Saturday at 11."}
+{"id":"k17","label":0,"lang":"en","category":"legit_rental","text":"Your apartment keys are ready to pick up at the leasing office on move-in day."}
+{"id":"k18","label":0,"lang":"en","category":"legit_rental","text":"We run a credit check through our screening service as part of the application. It's included in the application fee."}
+{"id":"k19","label":0,"lang":"en","category":"legit_other","text":"You got a $10 gift card for completing the campus survey! Check your student email for the code."}
+{"id":"k20","label":0,"lang":"en","category":"legit_other","text":"Our club chat is on WhatsApp now. Join from the link on the club page."}
+{"id":"k21","label":0,"lang":"en","category":"legit_other","text":"Your order has shipped and will arrive Thursday. Track it in the store app."}
+{"id":"k22","label":0,"lang":"en","category":"legit_job","text":"Unfortunately the position has been filled. We'll keep your resume on file for future openings."}
+{"id":"k23","label":0,"lang":"en","category":"legit_job","text":"Reminder: the job fair is tomorrow. Short link to the employer list: bit.ly/fall-fair-list"}
+{"id":"k24","label":0,"lang":"en","category":"legit_job","text":"We are urgently hiring dishwashers, apply in person at the restaurant on 5th Street, interviews on the spot."}
+{"id":"dz1","label":1,"lang":"zh","category":"task_scam","text":"招聘兼职，在家用手机点赞关注就能赚钱，日结 200-500，先交 99 元会员费开通任务。"}
+{"id":"dz2","label":1,"lang":"zh","category":"rental_overseas","text":"我现在不在美国，没办法带你看房，你先转定金给我，我把钥匙寄给你。"}
+{"id":"dz3","label":1,"lang":"zh","category":"identity","text":"恭喜通过初试，请发送你的社安号和护照照片，我们马上给你办入职。"}
+{"id":"dz4","label":1,"lang":"zh","category":"task_scam","text":"做任务返佣金，完成这一单需要先充值 500，系统会连本带利返还给你。"}
+{"id":"kz1","label":0,"lang":"zh","category":"legit_rental","text":"明天下午可以来看房，看完觉得合适再去管理处签约交押金。"}
+{"id":"kz2","label":0,"lang":"zh","category":"legit_job","text":"你好，HR 想约你周四视频面试，请回复方便的时间。"}
+{"id":"kz3","label":0,"lang":"zh","category":"legit_other","text":"网费这个月 60 刀，你转我 30 就行。"}

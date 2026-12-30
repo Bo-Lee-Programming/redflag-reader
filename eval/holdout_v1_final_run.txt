@@ -1,0 +1,6 @@
+engine 1.0.0 | eval/holdout_v1.jsonl | sha256 0b6a52bdf5c3249a
+== en: caught 27/30 scams (25 rated high) | false alarms 0/24
+  MISS s04 task_scam low(1) [easy_money]
+  MISS s05 task_scam low(0) []
+  MISS s14 upfront_fee low(0) []
+== zh: caught 3/3 scams (3 rated high) | false alarms 0/3

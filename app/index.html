@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RedFlag Reader: is this job or rental message a scam?</title>
+<meta name="description" content="Got a suspicious job or rental message? In seconds, see what kind of scam it looks like, what to do now, and warn a friend. Runs offline; nothing is uploaded.">
+<meta name="theme-color" content="#7a1f1f">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#msg">Skip to the message box</a>
+<header class="top">
+  <div class="wrap">
+    <p class="brand"><img src="icon.svg" alt="" width="28" height="28"> RedFlag Reader</p>
+    <p class="tag">Job or rental message look off? Know in seconds. Works offline; nothing leaves your device.</p>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <section aria-labelledby="h-check" id="input-area">
+    <h1 id="h-check">Is this message a scam?</h1>
+    <button type="button" id="paste-check" class="primary big" hidden>Paste &amp; check</button>
+    <p id="paste-help" class="help" hidden>Copy the message in your chat app, then tap the button. Or paste it below.</p>
+    <form id="form" novalidate>
+      <label for="msg" class="label">Message</label>
+      <textarea id="msg" name="msg" rows="5" spellcheck="false" aria-describedby="msg-help"
+        placeholder="e.g. Hi! We found your resume. Remote job, $300 a day. Reply YES to learn more."></textarea>
+      <p id="msg-help" class="help">English job and rental messages: texts, WhatsApp, email. The check runs on this device only.</p>
+      <div class="row">
+        <button type="submit" class="primary">Check message</button>
+        <button type="button" id="clear" class="ghost">Clear</button>
+      </div>
+      <fieldset class="examples">
+        <legend>Or try an example</legend>
+        <button type="button" class="chip" data-example="job">Job text</button>
+        <button type="button" class="chip" data-example="rental">Rental message</button>
+        <button type="button" class="chip" data-example="check">Check-and-send-back</button>
+        <button type="button" class="chip" data-example="legit">A real interview invite</button>
+      </fieldset>
+    </form>
+  </section>
+
+  <section id="result" class="result" aria-labelledby="verdict" hidden>
+    <div id="verdict-card" class="verdict-card">
+      <h2 id="verdict" tabindex="-1"><span id="lvl-tag" class="lvl-tag"></span> <span id="headline"></span></h2>
+      <p id="key-reason" class="key-reason"></p>
+    </div>
+
+    <h3 id="h-now">Do this now</h3>
+    <ol id="donow" class="donow" aria-labelledby="h-now"></ol>
+
+    <div class="row actions">
+      <button type="button" id="warn" class="primary">Warn a friend</button>
+      <button type="button" id="copy" class="ghost">Copy a safe reply</button>
+      <span id="copy-status" class="help" role="status"></span>
+    </div>
+
+    <div id="card-wrap" class="card-wrap" hidden>
+      <h3 id="h-card" tabindex="-1">Your warning card</h3>
+      <p class="help">Preview. It shows the scam type and the warning phrases, <strong>not your whole message</strong>, so no names or numbers from it are shared.</p>
+      <img id="card-img" alt="" width="360" height="450">
+      <div class="row">
+        <button type="button" id="card-share" class="primary" hidden>Share card</button>
+        <a id="card-download" class="button ghost" download="redflag-warning.png" href="#">Save image</a>
+        <button type="button" id="card-copytext" class="ghost">Copy as text</button>
+        <span id="card-status" class="help" role="status"></span>
+      </div>
+    </div>
+
+    <details id="d-flags">
+      <summary id="s-flags">All red flags, highlighted in the message</summary>
+      <blockquote id="highlighted" class="quote"></blockquote>
+      <ol id="flags" class="flags"></ol>
+    </details>
+    <details>
+      <summary>Full checklist and where to report</summary>
+      <ul id="checklist" class="checklist"></ul>
+    </details>
+    <details>
+      <summary>See the safe reply</summary>
+      <label for="reply" class="help">You can edit it before copying.</label>
+      <textarea id="reply" rows="4"></textarea>
+    </details>
+
+    <p class="disclaimer"><strong>No red flags does not mean safe.</strong> This matches known scam patterns. It can miss new wording and sometimes flags real messages.</p>
+  </section>
+
+  <section aria-labelledby="h-how" class="how">
+    <h2 id="h-how">How it works</h2>
+    <ul>
+      <li><strong>Private:</strong> plain JavaScript in your browser. No server, no AI service, no tracking. Install it and it works with no signal.</li>
+      <li><strong>Fast to reach:</strong> on Android, install it and use your chat app's <em>Share</em> menu to send a message straight here. On iPhone, copy the message and tap <em>Paste &amp; check</em>.</li>
+      <li><strong>Explainable:</strong> every warning points to the exact words that triggered it.</li>
+      <li><strong>Pattern combinations, not single keywords:</strong> "Zelle" alone is fine between roommates; "send the deposit by Zelle and I'll mail the keys" is not.</li>
+      <li><strong>Honest about errors:</strong> see the <a href="evaluation.html">published test results</a>, including every miss.</li>
+    </ul>
+    <p>Report scams to <a href="https://reportfraud.ftc.gov/" rel="noopener">ReportFraud.ftc.gov</a>. Forward scam texts to 7726 (SPAM).</p>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>RedFlag Reader app v<span id="appver"></span>, rules v<span id="ver"></span>. Built in November 2026. English-language patterns only.</p>
+</footer>
+<script src="redflag.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

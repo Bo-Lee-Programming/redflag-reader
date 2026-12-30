@@ -1,0 +1,60 @@
+{
+ "engine": "1.0.0",
+ "date": "2026-11-11T00:05:35.308Z",
+ "sets": [
+  {
+   "name": "dev_v1",
+   "file": "eval/dev_v1.jsonl",
+   "sha256": "daa30ebb15f7a4a4b2330a7031a8e14c20955245129cfb1fcc9fc5dd54e1008f",
+   "stats": {
+    "en": {
+     "scams": 30,
+     "caught": 30,
+     "ratedHigh": 26,
+     "legit": 24,
+     "falseAlarms": 0
+    }
+   },
+   "errors": []
+  },
+  {
+   "name": "holdout_v1",
+   "file": "eval/holdout_v1.jsonl",
+   "sha256": "0b6a52bdf5c3249a9e0e7263e11c00b899ad15732dcbe8475a7809c925849e26",
+   "stats": {
+    "en": {
+     "scams": 30,
+     "caught": 27,
+     "ratedHigh": 25,
+     "legit": 24,
+     "falseAlarms": 0
+    }
+   },
+   "errors": [
+    {
+     "id": "s04",
+     "label": 1,
+     "category": "task_scam",
+     "level": "low",
+     "flags": [
+      "easy_money"
+     ]
+    },
+    {
+     "id": "s05",
+     "label": 1,
+     "category": "task_scam",
+     "level": "low",
+     "flags": []
+    },
+    {
+     "id": "s14",
+     "label": 1,
+     "category": "upfront_fee",
+     "level": "low",
+     "flags": []
+    }
+   ]
+  }
+ ]
+}
